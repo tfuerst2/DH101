@@ -2,3 +2,9 @@
 # Week 1 Reflection
 
 Reflect 1: What counts as “making” in the age of AI? What might be gained/lost when machines participate in making?
+
+Photogrammar is an example of how “making” could mean many different things. In this website, “making” includes collecting, organizing, categorizing, editing, and presenting historical photographs in a way that allows users to interact with them. The photographers took the photos, but the Photogrammar team turned the photos into an interactive website and map. They also made decisions on which photos fall into certain categories, how to organize the data, and how to display the photos which affect how people understand history. 
+
+When machines participate in making, the process becomes faster but it also may change how information is presented. Photogrammar uses technology to organize hundreds of thousands of photographs and allows users to search based on location, date, photographer, and different categories. The machine helps users find connections and patterns that would be hard to find just by looking at photographs. For example if you want to see pictures of Pearl Harbor you are able to put the date and then click on that part of the map to see real photos taken from that day. The machine is still working with information that humans have collected and organized. The people made decisions of how to categorize the photos and what information to provide. 
+
+This also shows that technology is not completely objective. If certain counties, events, or photographs that are missing, then the website cannot tell the full story of the past. The website design also factors into what the user sees. For example the map and categories are easy to find but the timeline is harder with it being at the very bottom of the website. Photogrammar shows that making involves both humans in machines. The humans provided the history and organization, while the machines help present the information easier.

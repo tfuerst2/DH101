@@ -3,3 +3,5 @@
 # Week 6 Reflection
 
 Reflect 6: What do we gain/lose when machines “read” literature for us?
+
+When machines read literature, we gain the ability to see patterns that we don't notice on our own such as repeated words and how often they are in the story. Tools like Voyant help us see these patterns and recognize which words or ideas may be important. This can make it easier to look at a story from a different perspective and notice things that would normally be missed. We can also lose the deeper meaning when we only look at patterns. A machine can show how often words are used, but it is unable to understand the emotions and messages behind those words. In terms of ChatGPT it can help you understand text, but it takes away your creative freedom. If you solely rely on a machine to help you understand text, you don't fully grasp the intended message. The way I may read something could be different to the way someone else does. ChatGPT cannot give you and original idea that hasn't already been thought of, so this is why it is important to still understand the text in you own way before using machines. 

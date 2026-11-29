@@ -1,8 +1,7 @@
 # Week 3 – Selfie & Identity
 
 ## The Artifact
-Describe or embed your artifact here.
-Include images, links, or media as appropriate.
+![AI-modified selfie exploring identity](week03-selfie.png)
 
 ## Process Notes
 How did you make this?
