@@ -39,9 +39,12 @@ not just copying the image but using it to interpret instructions and fill gaps 
 patterns it has learned. So the image is a representation of me and an AI version of me.
 ## Attribution & AI Use
 Tool used: Used Chatgpt
+
 Prompt: For the first image I told it to just give me a beard. For the second image I told it
 to give me a beard, make me bold, and wear a Ralph Lauren polo.
+
 What the AI generated: It generated an edited image of me bald with a beard wearing a
 Ralph Lauren polo.
+
 What I changed or decided: I chose the original photo and decided what features to
 change

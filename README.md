@@ -15,3 +15,6 @@ Hello, DH - this site will document my critical making this semester.
 - [Week 11 Reflection](reflections/week11.md)
 - [Week 12 Reflection](reflections/week12.md)
 - [Week 13 Reflection](reflections/week13.md)
+## Weekly Projects
+
+- [Week 3 - Selfie & Identity](makes/week03.md)
