@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Taylor Fuerst | DH101 Portfolio</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #eef2f7;
+    color: #1e293b;
+    line-height: 1.7;
+}
+
+header {
+    background: #14283f;
+    color: white;
+    padding: 35px 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header p {
+    color: #cbd5e1;
+    margin-bottom: 0;
+}
+
+nav {
+    background: #203b58;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 12px;
+}
+
+nav button {
+    background: transparent;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    font-size: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+nav button:hover,
+nav button.active {
+    background: #3b638c;
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 35px 20px;
+    min-height: 65vh;
+}
+
+section {
+    display: none;
+}
+
+section.active {
+    display: block;
+}
+
+.hero {
+    background: linear-gradient(135deg, #14283f, #315e91);
+    color: white;
+    padding: 55px 35px;
+    border-radius: 14px;
+    margin-bottom: 35px;
+}
+
+.hero h2 {
+    font-size: 38px;
+    line-height: 1.2;
+    margin-top: 10px;
+}
+
+.hero p {
+    color: #dbeafe;
+    max-width: 700px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #dbe3ec;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+.card h3 {
+    color: #14283f;
+    margin-top: 0;
+}
+
+.card p {
+    color: #64748b;
+}
+
+.card a, .card button {
+    display: inline-block;
+    background: #315e91;
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.card a:hover, .card button:hover {
+    background: #14283f;
+}
+
+.week {
+    color: #315e91;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+footer {
+    background: #14283f;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 25px;
+}
+
+button:focus-visible, a:focus-visible {
+    outline: 3px solid #f59e0b;
+    outline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    nav button {
+        padding: 10px;
+        font-size: 13px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Taylor Fuerst</h1>
+    <p>DH101 | Digital Humanities Portfolio</p>
+</header>
+
+<nav aria-label="Main navigation">
+    <button onclick="showPage('home')" data-page="home">Home</button>
+    <button onclick="showPage('makes')" data-page="makes">Makes</button>
+    <button onclick="showPage('reflections')" data-page="reflections">Reflections</button>
+    <button onclick="showPage('ethics')" data-page="ethics">Sustainability & Ethics</button>
+    <button onclick="showPage('about')" data-page="about">About</button>
+    <button onclick="showPage('ailog')" data-page="ailog">AI Log</button>
+</nav>
+
+<main>
+
+<!-- HOME PAGE -->
+
+<section id="home" class="active">
+
+    <div class="hero">
+        <span>FALL 2026 | DIGITAL HUMANITIES</span>
+
+        <h2>Critical Making in the Age of AI</h2>
+
+        <p>
+            Welcome to my digital humanities portfolio.
+            This website documents my creative projects,
+            weekly reflections, and exploration of the
+            relationship between artificial intelligence,
+            technology, creativity, and humanity.
+        </p>
+    </div>
+
+    <h2>Explore My Portfolio</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Weekly Makes</h3>
+            <p>Explore my creative projects and digital artifacts from throughout the semester.</p>
+            <button onclick="showPage('makes')">View Makes</button>
+        </div>
+
+        <div class="card">
+            <h3>Weekly Reflections</h3>
+            <p>Explore my thoughts on artificial intelligence, creativity, and society.</p>
+            <button onclick="showPage('reflections')">View Reflections</button>
+        </div>
+
+        <div class="card">
+            <h3>Sustainability & Ethics</h3>
+            <p>Investigating the environmental and ethical impacts of artificial intelligence.</p>
+            <button onclick="showPage('ethics')">Explore Ethics</button>
+        </div>
+
+        <div class="card">
+            <h3>About Me</h3>
+            <p>Learn more about me and my experience in Digital Humanities.</p>
+            <button onclick="showPage('about')">About Me</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- MAKES PAGE -->
+
+<section id="makes">
+
+    <h2>Weekly Makes</h2>
+
+    <p>A collection of my creative assignments and digital projects throughout the semester.</p>
+
+    <div class="grid" id="makes-list"></div>
+
+</section>
+
+<!-- REFLECTIONS PAGE -->
+
+<section id="reflections">
+
+    <h2>Weekly Reflections</h2>
+
+    <p>My written reflections exploring the major questions and themes discussed throughout DH101.</p>
+
+    <div class="grid" id="reflections-list"></div>
+
+</section>
+
+<!-- SUSTAINABILITY PAGE -->
+
+<section id="ethics">
+
+    <h2>Sustainability & Ethics</h2>
+
+    <div class="card">
+        <h3>The Environmental Impact of AI</h3>
+
+        <p>
+            This section explores the environmental costs
+            of artificial intelligence, including energy
+            consumption, carbon emissions, water usage,
+            and the ethical responsibilities associated
+            with AI development.
+        </p>
+
+        <p>My sustainability and ethics assignment will be linked here.</p>
+    </div>
+
+</section>
+
+<!-- ABOUT PAGE -->
+
+<section id="about">
+
+    <h2>About Me</h2>
+
+    <div class="card">
+        <h3>Taylor Fuerst</h3>
+
+        <p>
+            My name is Taylor Fuerst, and this website
+            documents my work throughout DH101.
+            Through this course, I have explored how
+            artificial intelligence influences creativity,
+            human identity, society, and the environment.
+        </p>
+
+        <p>
+            This portfolio brings together my projects,
+            reflections, and experiences from the semester.
+        </p>
+    </div>
+
+</section>
+
+<!-- AI LOG PAGE -->
+
+<section id="ailog">
+
+    <h2>AI Use Documentation</h2>
+
+    <div class="card">
+        <p>
+            This section is dedicated to documenting my
+            use of artificial intelligence throughout
+            the semester.
+        </p>
+
+        <p>My AI usage documentation will be linked here.</p>
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+    <p>Taylor Fuerst | DH101 | Fall 2026</p>
+    <p>Critical Making in the Age of AI</p>
+</footer>
+
+<script>
+
+function showPage(page) {
+    const target = document.getElementById(page);
+
+    if (!target || target.tagName !== "SECTION") {
+        page = "home";
+    }
+
+    document.querySelectorAll("main section").forEach(section => {
+        section.classList.toggle("active", section.id === page);
+    });
+
+    document.querySelectorAll("nav button").forEach(button => {
+        const active = button.dataset.page === page;
+        button.classList.toggle("active", active);
+        button.setAttribute("aria-pressed", active);
+    });
+
+    history.replaceState(null, "", "#" + page);
+    window.scrollTo(0, 0);
+}
+
+const projectNames = {
+    3: "Selfie & Identity"
+};
+
+for (let week = 1; week <= 13; week++) {
+
+    const number = String(week).padStart(2, "0");
+
+    const projectName = projectNames[week] || "Weekly Make";
+
+    document.getElementById("makes-list").innerHTML += `
+        <div class="card">
+            <span class="week">WEEK ${week}</span>
+            <h3>${projectName}</h3>
+            <p>Explore my creative assignment for Week ${week}.</p>
+            <a href="makes/week${number}.html">View Project</a>
+        </div>
+    `;
+
+    document.getElementById("reflections-list").innerHTML += `
+        <div class="card">
+            <span class="week">WEEK ${week}</span>
+            <h3>Week ${week} Reflection</h3>
+            <p>Read my written reflection for Week ${week}.</p>
+            <a href="reflections/week${number}.html">Read Reflection</a>
+        </div>
+    `;
+}
+
+showPage(location.hash.substring(1) || "home");
+
+</script>
+
+</body>
+</html>
