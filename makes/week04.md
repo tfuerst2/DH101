@@ -1,4 +1,4 @@
-# Week 4 – Comic & Storytelling
+# Week 4: Comics and Storytelling
 
 ## The Artifact
 ![Six-panel comic showing a student procrastinating on homework because of phone distractions](week04-comic.webp.png)
