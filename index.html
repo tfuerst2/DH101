@@ -365,7 +365,7 @@ for (let week = 1; week <= 13; week++) {
 
     const projectName = projectNames[week] || "Weekly Make";
 
-    document.getElementById("makes-list").innerHTML += `
+if (week !== 2) document.getElementById("makes-list").innerHTML += `
         <div class="card">
             <span class="week">WEEK ${week}</span>
             <h3>${projectName}</h3>
