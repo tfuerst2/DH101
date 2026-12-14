@@ -14,13 +14,10 @@
 
 ![Final AI-modified selfie exploring identity](week03-selfie.png)
 
-## Process Notes
-How did you make this?
-What tools did you use?
-What decisions did you make?
+
 
 ## Reflection
-Respond to this week’s reflection prompt in 200–300 words.
+
 When I look at the images, I see myself in some of the basic features and choices that
 are carried over from the original photo I uploaded. The face shape, skin tone, and
 smile are all very similar. There are some parts of the photos where I do not see myself.

@@ -8,12 +8,14 @@ Include images, links, or media as appropriate.
 Photogrammar is an interactive website and map that organizes historical photos in the
 United States from 1935 to 1945. You are able to explore photos by location, date, and
 photographer creating an interactive way to look at history.
+
 2. What Is the Project Made From? (Data)
 Historical photographs, dates, locations, photographers, and descriptions all count as part of the
 data. The primary source for the data comes from the Farm Security Administration (FSA) and
 the Office of War Information (OWI). One thing that feels missing is part of the data/photos is
 blacked out not showing the whole picture. Another thing that is excluded is certain counties or
 events resulting in perspectives not truly being represented.
+
 3. Tools, Algorithms, or Systems
 Photogrammar is an interactive website where you can zoom in on different parts of the country
 to see photos from the 1930s and 1940s. Another tool that is used is a treemap which helps you
@@ -21,11 +23,13 @@ explore based on different categories such as work, homes and living conditions,
 many more. The website does not seem to use any AI to help the user experience. The
 searching and organization of the photos are mainly automated, while the design and the
 categories are guided by the makers of the website.
+
 4. Human Labor & Decisions
 The data was collected from photographers and archivists who documented and reserved the
 photographs from a century ago. The data was then categorized and cleaned by the
 Photogrammar team. Human judgment comes into play when deciding which photographs to
 include, where to categorize them, and how to display the information to the users.
+
 5. Design as Argument
 The website uses visual design and interactive maps to show where, when, and who took the
 photo. The project makes it easy to see patterns of different photos with the map and the
@@ -33,13 +37,9 @@ different categories. Another thing that is easy to see is the photographers and
 picture. One thing that is difficult to see is the timeline with it being at the very bottom and hard
 to see without looking for it. A better place for it would be at the top of the website instead of at
 the very bottom.
-## Process Notes
-How did you make this?
-What tools did you use?
-What decisions did you make?
+
 
 ## Reflection
-Respond to this week’s reflection prompt in 200–300 words.
 
 Photogrammar is an example of how “making” could mean many different things. In this
 website, “making” includes collecting, organizing, categorizing, editing, and presenting historical
@@ -62,7 +62,7 @@ find but the timeline is harder with it being at the very bottom of the website.
 shows that making involves both humans in machines. The humans provided the history and
 organization, while the machines help present the information easier. 
 ## Attribution & AI Use
-- Tools used:
-- AI prompts (summary):
-- What AI generated:
-- What you changed or decided:
+- Tools used: Photogrammar 
+- AI prompts (summary): None 
+- What AI generated: None 
+- What you changed or decided: I decided what photographs to look at and what a make is. 

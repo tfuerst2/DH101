@@ -3,13 +3,9 @@
 ## The Artifact
 ![alt text](gif.gif)
 
-## Process Notes
-How did you make this?
-What tools did you use?
-What decisions did you make?
+
 
 ## Reflection
-Respond to this week’s reflection prompt in 200–300 words.
 
 When an image repeats itself it makes it seem more noticeable because you keep
 seeing the same action happen over and over. In my GIF, I used a video of me training in baseball with me falling over the base. When the video is turned into a GIF the fall keeps happening which makes the moment seem funnier and more dramatic. The repetition can also make the GIF more entertaining because we know what is going to happen but we still watch it happen over and over.
