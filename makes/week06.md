@@ -7,13 +7,14 @@ Include images, links, or media as appropriate.
 This interactive map explores the global infrastructure, resources, and hidden labor behind artificial intelligence.
 
 <iframe
-  title="Hidden Geographies of AI"
-  width="100%"
-  height="600"
-  style="border:0; border-radius:12px;"
   src="https://www.arcgis.com/apps/Embed/index.html?webmap=8813681c84714ffb83219dd71b2a4010&zoom=true&legend=true"
+  width="100%"
+  height="650"
+  style="border:0;"
+  title="Interactive Map of Hidden Geographies of AI"
   allowfullscreen>
 </iframe>
+
 
 
 ## Reflection
