@@ -322,14 +322,12 @@ const projectNames = {
     5: "GIF & Remix Culture"
 };
 
-for (let week = 1; week <= 13; week++) {
-
-    const number = String(week).padStart(2, "0");
+for (let week = 1; week <= 14; week++) {
+        const number = String(week).padStart(2, "0");
 
     const projectName = projectNames[week] || "Weekly Make";
 
-if (week !== 2) document.getElementById("makes-list").innerHTML += `
-        <div class="card">
+if (week !== 2 && week <= 13) document.getElementById("makes-list").innerHTML += `        <div class="card">
             <span class="week">WEEK ${week}</span>
             <h3>${projectName}</h3>
             <p>Explore my creative assignment for Week ${week}.</p>
