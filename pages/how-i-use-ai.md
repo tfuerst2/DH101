@@ -1,3 +1,7 @@
+﻿---
+layout: default
+---
+
 # How I Use AI
 
 Throughout this course, I have approached AI as a tool to support my learning and creativity rather than replace my own thinking. I primarily used ChatGPT to brainstorm ideas, understand difficult concepts, organize information, generate images, and assist with coding my website. Although AI helped me complete certain tasks more efficiently, I remained responsible for making creative decisions and determining the direction of my projects.

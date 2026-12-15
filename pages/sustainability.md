@@ -1,3 +1,7 @@
+﻿---
+layout: default
+---
+
 
 
 ## The Environmental Cost of AI
@@ -29,6 +33,7 @@ Although individuals have a responsibility to use AI thoughtfully, technology co
 ## References
 
 Crawford, K., & Joler, V. (2018). [Anatomy of an AI System](https://anatomyof.ai/).
+
 
 
 
