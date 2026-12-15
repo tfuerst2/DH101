@@ -1,0 +1,21 @@
+Throughout this semester, my understanding of artificial intelligence and its relationship with humanity has changed significantly. Before taking this course, I primarily viewed AI as a tool that could make everyday tasks easier and more efficient. However, through our readings, discussions, and projects, I have learned that AI is much more complicated than that. While AI can perform tasks that once required human intelligence, I believe that being human is defined by our ability to think critically, experience emotions, make meaningful decisions, and take responsibility for our actions.
+
+One reading that influenced my understanding of AI was On the Dangers of Stochastic Parrots by Bender et al. (2021). The authors discuss the limitations of large language models and the difference between generating language and understanding its meaning. This connects to my project comparing Voyant and ChatGPT for text analysis. Although AI can quickly identify patterns and generate interpretations, humans are still responsible for determining whether those interpretations are accurate and meaningful. This project helped me recognize that producing an intelligent response is not necessarily the same as possessing human intelligence.
+
+Another important reading was Data Feminism by Catherine D’Ignazio and Lauren Klein (2020). The authors examine how data is connected to power and inequality. This relates to my digital mapping and network visualization projects, where I explored the global infrastructure behind artificial intelligence. These projects showed me that AI is not independent of society. It depends on relationships between companies, countries, workers, and natural resources. The way information is presented can also influence which people and issues receive attention and which remain invisible.
+
+Similarly, Anatomy of an AI System by Kate Crawford and Vladan Joler (2018) changed how I think about the environmental and ethical consequences of AI. Their work examines the physical resources and human labor behind artificial intelligence. This directly connects to my projects on the hidden costs of AI and its carbon emissions. Before this course, I rarely considered the environmental impact of using AI. I now understand that even though AI appears to exist digitally, it relies on physical infrastructure, electricity, natural resources, and human labor.
+
+My creative projects also helped me understand the relationship between AI and human creativity. Whether I was creating an AI-generated image, building a weather generator, developing an interactive game, or imagining the future of Denison University, human decision-making remained an important part of the process. AI could generate ideas and content, but I was responsible for determining the direction of the project and deciding which outputs were meaningful.
+
+Ultimately, I do not believe the future of AI will be completely utopian or dystopian. Instead, I believe its impact will depend on how humans choose to develop and use it. AI has the potential to improve education, medicine, creativity, and many other areas of society. As a biology major, I am particularly interested in how AI could contribute to scientific research and healthcare. However, these benefits should not come at the expense of human responsibility, independent thinking, or ethical decision-making.
+
+My biggest takeaway from this course is that AI should enhance humanity rather than replace it. Being human in the age of AI means maintaining our curiosity, creativity, empathy, and ability to question the world around us. Technology may continue to become more advanced, but humans must remain responsible for deciding what we value and what kind of future we want to create.
+
+References
+
+Bender, E. M., Gebru, T., McMillan-Major, A., & Shmitchell, S. (2021). On the dangers of stochastic parrots: Can language models be too big? Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency, 610–623.
+
+D’Ignazio, C., & Klein, L. F. (2020). Data feminism. MIT Press.
+
+Crawford, K., & Joler, V. (2018). Anatomy of an AI system. https://anatomyof.ai/
