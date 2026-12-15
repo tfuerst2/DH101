@@ -1,67 +1,52 @@
-# Week 7 – Network Visualization: AI Supply Chain
+# Week 7 – Hidden Geographies of AI
 
-## Artifact
 
-This interactive network explores the connections between AI companies, countries, raw materials, and the global supply chain behind artificial intelligence.
+## The Artifact
+Describe or embed your artifact here.
+Include images, links, or media as appropriate.
+
+This interactive map explores the global infrastructure, resources, and hidden labor behind artificial intelligence.
 
 <iframe
-  src="https://embed.kumu.io/bed25958f681688a8e80f89c1b9772ff#untitled-map"
   width="100%"
   height="650"
   style="border:0; border-radius:12px;"
-  title="Interactive AI Supply Chain Network"
+  allow="local-network-access; geolocation"
+  title="Digital Map of AI's Infrastructures"
+  src="https://www.arcgis.com/apps/mapviewer/index.html?configurableview=true&webmap=8813681c84714ffb83219dd71b2a4010&theme=light&heading=true&legend=true&information=true&scroll=false&center=21.89082556202163,16.35505281339391&scale=147914381.8978885"
   allowfullscreen>
 </iframe>
 
 
 
+
 ## Reflection
 
-Network Analysis: AI Supply Chain Network
+Research Documentation
 
-My network shows how the AI industry depends on connections between technology
-companies, hardware manufacturers, cloud services, raw materials, and workers. Microsoft,
-OpenAI, and Anthropic are important nodes because they represent companies that are
-developing AI. NVIDIA and TSMC are also important because AI systems depend on chips, and
-NVIDIA designs chips that companies such as TSMC manufacture. This shows that the
-development of AI is more than just companies creating AI models.
-There are several groups that are in my network. The first group is the AI companies and
-cloud services, such as Microsoft Azure, Amazon Web Services, and Google Cloud. The
-second included hardware companies and equipment like NVIDIA, AMD, GPUs, semiconductor
-chips, and servers. The third group includes raw materials and extraction locations, such as
-cobalt in the Democratic Republic of the Congo and lithium in Chile. The final group is the
-workers who contribute in mining and data annotation. These groups connected because AI
-companies need cloud computing, physical resources, natural resources, and human labor to
-develop these AI systems.
-One thing I was surprised about was how many different companies and resources that
-are connected to AI. For example I was surprised to find out that OpenAI uses Microsoft Azure
-even though they are rivals. I also noticed that well-known technology companies are only one
-part of the network. Workers involved in mining and data annotation help make AI possible,
-even though they may receive less attention than the companies developing the technology.
-One thing that is missing from my network is that it does not show every AI supply chain
-or exactly where all the materials come from. It also does not fully represent the environmental
-effects of mining and data centers, such as water use.
+For my project I used Arcgis for my mad and had three different categories to my map:
+corporate headquarters, data centers, and mining sites. I wanted to show how AI depends on many different resources globally rather than just existing as software. For the corporate headquarters I used the company's information to find the location for the headquarters of OpenAI, Microsoft, and Anthropic. For the data centers, I used company information about facilities in Oregon, Iowa, and Northern Virginia’s data center concentration. The Virginia Joint Legislative Audit and Review Commission’s report on data centers helped me understand why companies build computing facilities in certain locations. Some of the reasons that are a factor are land, electricity, water, and internet networks. Microsoft's information about its Iowa data centers show that AI infrastructure depends on resources and the surrounding environment. For
+mining I used the U.S Geological Survey which provided geographic information about lithium resources in South American’s Lithium Triangle. I also used Amnesty International which gave information about cobalt and copper in Democratic Republic of the Congo but it also talks about the human-right concerts that come with the extraction of these minerals. I then used Global Witness to look at the rare-earth mining that is taking place in China and Myanmar. Over 90% of global rare earth processing is located in China.
+
+The hardest part of my research was determining which locations use certain mines.
+Most of the AI companies don’t specifically tell you that they use certain mining sites. I distinguished confirmed connections from locations that represent the AI industry. I did not assume that every mineral-producing region supplies said company directly. Another challenge was getting the exact location of certain resources that are mined. I think part of this has to do with security issues in the countries, as well as the fact that mining operations can be spread across a large area. Some companies also keep details about their suppliers private, making it difficult to know where exactly they get their materials used in AI from. What surprised me the most was how geographically separated the different parts of the AI process are. Decisions may be made in California but the computing infrastructure may operate in other states or countries, and the resources come from areas thousands of miles away.
+
 
 Artist Statement
 
-My network shows how power in the AI industry is concentrated among the large
-technology companies. These companies are highly visible because they develop AI systems
-and rely on major cloud and hardware providers. However, my network also shows that AI
-depends on resources and workers that don’t receive as much attention. I used different colors
-to separate AI companies, hardware, cloud infrastructure, raw materials, locations, and workers.
-Doing this made it easier to show how these groups connect. Mining workers, data annotators,
-and resource producing regions may appear less important in the network, but they help make
-AI possible. This is showing the imbalance between the companies who receive most of the
-attention versus the people who are making it possible.
-Some of the AI supply chain is missing from my network because not every AI company
-publicly displays all partners. If I created a different network, I could focus more on the workers,
-mining locations, and environmental impacts instead of the major companies. Doing this would
-show a different story of how AI is really run and developed. Overall, my network shows that AI
-is not just software but it is a global system that depends on human labor, technology, and
-resources.
+My map argues that artificial intelligence is not just a digital technology but depends on a global network of corporate headquarters, data centers, mineral extraction, and human labor. By mapping these locations I wanted to show how the benefits and costs of AI are not distributed evenly around the world.
 
+The corporate headquarters layer, which is shown in green on the map, shows where
+many important decisions about AI development and investment are made. The data-center
+layer, shown in red on map, reveals the physical infrastructure required to run AI systems, including buildings, electricity, and water for cooling. The mining and labor layer, shown in blue on map, shows the resources and human work that are often overlooked when AI is described as virtual. Looking at these layers together shows that the companies controlling AI are often in different places from the communities that provide the resources and workers needed to build and operate it.
+
+This connects to Data Feminism because it challenges the idea that data and maps are
+neutral. The locations I choose to include influence which people and problems become visible. I also recognize that some information is missing because companies do not publicly disclose all their suppliers and labor works.
+
+If a technology CEO created this map, it might emphasize investment, innovation, and
+economic growth. A mine worker or a person living near a data center might focus instead on
+working conditions and water use. Adding these perspectives would change the story that the
+map tells.
 ## Attribution & AI Use
-- Tools used: Kumu was used to make the supply chain.
-- AI prompts (summary): No AI was used. 
-- What AI generated: None
-- What you changed or decided: I decided what supply chain we were going to be looking at. 
+For my map I decided to use Arcgis. I used AI to help find some sources on the mining sites and data centers. I also used AI/google to help find the addresses for the mining and data centers.
+
