@@ -32,6 +32,7 @@ Most of the AI companies don’t specifically tell you that they use certain min
 
 
 Artist Statement
+
 My map argues that artificial intelligence is not just a digital technology but depends on a global network of corporate headquarters, data centers, mineral extraction, and human labor. By mapping these locations I wanted to show how the benefits and costs of AI are not distributed evenly around the world.
 
 The corporate headquarters layer, which is shown in green on the map, shows where
