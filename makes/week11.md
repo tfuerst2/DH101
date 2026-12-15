@@ -1,19 +1,35 @@
-# Week 11 – AI & Labor
+# Week 11 – The Hidden Cost of AI
 
 ## The Artifact
-Describe or embed your artifact here.
-Include images, links, or media as appropriate.
 
-## Process Notes
-How did you make this?
-What tools did you use?
-What decisions did you make?
-
-## Reflection
-Respond to this week’s reflection prompt in 200–300 words.
-
-## Attribution & AI Use
-- Tools used:
-- AI prompts (summary):
-- What AI generated:
-- What you changed or decided:
+<style>
+.week11 {max-width: 900px; margin: 1.5rem auto; color:#162424; background:#f3efe4; border-radius:14px; overflow:hidden; font-family:system-ui,sans-serif;}
+.week11 .w11-header {background:#162424;color:#fff;padding:clamp(18px,4vw,40px);}
+.week11 .w11-header p {margin:0;color:#e2e8e4;}
+.week11 .w11-body {padding:clamp(12px,3vw,28px);}
+.week11 img {display:block;width:100%;height:auto;border-radius:6px;animation:w11-enter .6s ease-out;}
+.week11 details {background:#fff;border:1px solid #d4d4ca;border-radius:8px;margin:12px 0;padding:14px;}
+.week11 summary {cursor:pointer;font-weight:700;color:#162424;}
+.week11 details p {line-height:1.65;color:#162424;}
+.week11 a {color:#24574e;overflow-wrap:anywhere;text-decoration:underline;}
+.week11 .w11-download {display:inline-block;background:#162424;color:#fff;padding:12px 18px;border-radius:8px;margin:16px 0;}
+.week11 a:focus-visible,.week11 summary:focus-visible {outline:3px solid #a34b24;outline-offset:4px;}
+@keyframes w11-enter {from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.week11 img{animation:none;}}
+</style>
+<section class="week11" aria-label="The Hidden Cost of AI infographic">
+<div class="w11-header"><p>The minerals beneath the machines</p></div>
+<div class="w11-body">
+<img src="./week11-infographic.png" alt="Infographic about AI’s material supply chain, highlighting cobalt mining labor in the DRC, lithium extraction and water in Chile, and copper demand for data centers. Full text follows in an expandable section." width="1224" height="1584">
+<a class="w11-download" href="./week11-original.pdf" download>Download original PDF</a>
+<details><summary>Read the infographic as text</summary><p>THE HIDDEN<br>COST OF AI<br>The minerals beneath the machines<br>AI IS NOT JUST CODE.<br>It runs on minerals, land, water—and human labor.<br>Servers, power systems and batteries depend on mined materials. The people and places that<br>supply them are often far from the polished apps and data centers that consumers see.<br>76%<br>of global mined cobalt<br>came from the Democratic Republic of<br>the Congo in 2024.<br>USGS, 2025<br>250–550 kt<br>of copper<br>could be used by data centers<br>worldwide in 2030, IEA estimates.<br>IEA, 2025<br>2024<br>labor warning<br>U.S. Labor Department reports children<br>perform dangerous cobalt-ore mining<br>tasks in the DRC.<br>USDOL, 2024<br>01 / THE WORK<br>Cobalt: the human cost<br>In the DRC, cobalt is mined in both industrial operations and artisanal mines. Artisanal miners may dig,<br>sort and carry ore using basic tools. Amnesty International documented hazardous conditions,<br>exposure risks and child labor in artisanal cobalt mining. The U.S. Department of Labor’s 2024 findings<br>also identify children doing dangerous tasks in cobalt-ore mining.<br>02 / THE ENVIRONMENT<br>Lithium: water in a dry landscape<br>In Chile’s Atacama region, lithium is extracted from underground brines in an extremely arid<br>ecosystem. Brine-based extraction and evaporation can put pressure on water systems, wetlands,<br>vegetation and local livelihoods. The OECD identifies concerns about water scarcity and impacts on<br>Indigenous communities.<br>03 / THE AI CONNECTION<br>Copper: the infrastructure behind the screen<br>AI data centers need electricity distribution, cooling and network systems. Copper is used in cables,<br>connectors, power equipment and cooling infrastructure. The IEA estimates data-center copper<br>demand could reach 250,000–550,000 metric tons in 2030. This includes conventional and AI data<br>centers—not AI alone.<br>WHO BENEFITS—AND WHO BEARS THE COST?<br>AI companies, cloud providers and investors capture value from digital services and<br>infrastructure. Mining workers and nearby communities supply essential materials while often<br>facing greater health, labor and environmental risks. The chain is unequal: extraction happens in<br>particular places, while profits and decision-making take place elsewhere.</p></details>
+<details><summary>Research Notes</summary><p>I used five main sources to connect mineral extraction to the physical infrastructure of AI. The U.S. Geological Survey’s Mineral Commodity Summaries 2025 provided the production figure: the Democratic Republic of the Congo accounted for an estimated 76% of global mined cobalt in 2024. The U.S. Department of Labor’s 2024 Findings on the Worst Forms of Child Labor documents children doing dangerous tasks in cobalt-ore mining in the DRC. Amnesty International’s report, “This Is What We Die For,” provides detailed reporting on hazardous artisanal cobalt mining, including unsafe tunnels, exposure risks and child labor. Because that report was published in 2016, I use it as documentation of reported risks, not as a current estimate of how many children work in mines.</p>
+<p>For the connection to AI infrastructure, I used the International Energy Agency’s 2025 Global Critical Minerals Outlook. It explains that data centers use copper in power distribution, cooling and network systems, and estimates that data-center copper demand could reach 250,000–550,000 metric tons in 2030. This estimate includes conventional and AI data centers, so I avoid claiming that all of this copper is used only for AI. Finally, the OECD’s 2026 work on lithium traceability describes water pressures associated with brine extraction in Chile’s Atacama region and concerns for ecosystems and local livelihoods.</p>
+<p>The hardest part was separating what is directly connected to AI from what is part of the wider technology and energy economy. Cobalt and lithium are strongly associated with rechargeable batteries, but not every battery is used in a data center. Copper provides a clearer direct link because it is used in data-center power and cooling infrastructure. Another challenge was comparing who earns money at each stage: reliable, comparable wage and profit figures were not available in the sources I used, so I did not invent a dollar comparison. What surprised me most was how physical the AI economy is. A service that feels weightless depends on mines, water, electricity, transport and workers. I also found that the environmental burden is geographically concentrated, while the benefits of digital services can be distributed globally</p></details>
+<details open><summary>Reflection — Design Statement</summary><p>I chose a one-page vertical infographic because it can communicate a complicated supply chain quickly and can be shared digitally or printed. The audience is students and other people who use AI tools but may not think about the materials and labor that make those tools possible. I wanted the design to feel direct and accessible rather than overly technical. A large headline creates a clear entry point, while three statistic cards give readers concrete facts before the infographic moves through the labor, environmental and infrastructure examples.</p>
+<p>The visual structure follows the path from extraction to digital infrastructure. The cobalt section focuses on workers and safety in the DRC; the lithium section shows that extraction also affects water, ecosystems and nearby communities; and the copper section makes the connection to data centers explicit. I included source labels beside the statistics and a source list in the supporting pages so people can check the evidence. I also distinguish estimates from measured figures and avoid implying that all mineral extraction is specifically for AI.</p>
+<p>The main idea is that AI may seem entirely digital, but it depends on a physical supply chain. This connects to Hicks’s discussion of systems that make some labor and experiences invisible: the AI system appears seamless to users because the work and environmental costs occur elsewhere. The infographic asks readers to question who gets to benefit from technological progress and who carries its costs. I want readers to feel curious and responsible, not simply guilty. A practical response is to demand supply-chain transparency, independent labor protections, environmental accountability and meaningful participation by affected communities.</p></details>
+<details><summary>Sources</summary><ul><li><a href="https://pubs.usgs.gov/periodicals/mcs2025/mcs2025.pdf">https://pubs.usgs.gov/periodicals/mcs2025/mcs2025.pdf</a></li><li><a href="https://www.dol.gov/agencies/ilab/resources/reports/child-labor/congo-democratic-republic-drc">https://www.dol.gov/agencies/ilab/resources/reports/child-labor/congo-democratic-republic-drc</a></li><li><a href="https://www.amnesty.org/en/srv/htdocs/wpcontent/uploads/2021/05/AFR6231832016ENGLISH.pdf">https://www.amnesty.org/en/srv/htdocs/wpcontent/uploads/2021/05/AFR6231832016ENGLISH.pdf</a></li><li><a href="https://www.iea.org/reports/global-critical-minerals-outlook-2025">https://www.iea.org/reports/global-critical-minerals-outlook-2025</a></li><li><a href="https://www.oecd.org/en/publications/enhancing-resilience-through-traceability_a898687d-en/full-report/lithium_c523fa54.html">https://www.oecd.org/en/publications/enhancing-resilience-through-traceability_a898687d-en/full-report/lithium_c523fa54.html</a></li></ul></details>
+<details><summary>Attribution & AI Use</summary><p>Original infographic layout and text created for this assignment. No external photographs or images used. ChatGPT was used to for research organization and drafting.</p><p>Website presentation: ChatGPT assisted with converting the original PDF into an image and expandable HTML sections. The original PDF is unchanged.</p></details>
+</div>
+</section>
