@@ -27,3 +27,30 @@ a:focus-visible,button:focus-visible { outline:3px solid #fcd34d; outline-offset
 @keyframes dh-gradient { 0%,100% {background-position:0% 50%} 50% {background-position:100% 50%} }
 @media(max-width:600px) { main{padding:24px 14px} nav{position:static} nav button{font-size:14px;padding:9px 12px} .card{padding:20px} }
 @media(prefers-reduced-motion:reduce) { *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important} }
+
+/* Match embedded pages to the portfolio theme */
+
+#ethics .card,
+#howai .card,
+#ailog .card,
+#about .card {
+    background: #111827 !important;
+    padding: 0 !important;
+    border: 1px solid #475569;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: none;
+    transform: none !important;
+}
+
+#ethics iframe,
+#howai iframe,
+#ailog iframe,
+#about iframe {
+    background: #111827 !important;
+    display: block;
+    width: 100%;
+    border: none;
+    border-radius: 16px;
+}
+
